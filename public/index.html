@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/apex.png" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/apex.png" />
+    <link rel="shortcut icon" href="%PUBLIC_URL%/apex.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1f2937" />
+    <meta name="color-scheme" content="dark light" />
+    <meta
+      name="description"
+      content="APEXSOFT TECHNOLOGY PVT LTD. - Leading IT solutions provider specializing in Android, web, and iOS development."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <title>APEXSOFT TECHNOLOGY PVT LTD.</title>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root">
+      <!-- Loading fallback to prevent flash -->
+      <div style="
+        min-height: 100vh; 
+        display: flex; 
+        align-items: center; 
+        justify-content: center; 
+        background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+        font-family: 'Inter', sans-serif;
+      ">
+        <div style="text-align: center;">
+          <div style="
+            width: 48px; 
+            height: 48px; 
+            border: 4px solid #374151; 
+            border-top: 4px solid #6366f1; 
+            border-radius: 50%; 
+            animation: spin 1s linear infinite; 
+            margin: 0 auto 16px;
+          "></div>
+          <p style="color: #e5e7eb; font-weight: 500;">Loading ApexSoft...</p>
+        </div>
+      </div>
+      <style>
+        @keyframes spin {
+          0% { transform: rotate(0deg); }
+          100% { transform: rotate(360deg); }
+        }
+      </style>
+    </div>
+  </body>
+</html>
